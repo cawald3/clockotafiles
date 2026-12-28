@@ -17,6 +17,12 @@
       "file": "/sdcard/escape.wav",
       "repeat": false,
       "art": "art/party.pxa"
+    },
+    {
+      "time": "2026-12-28 23:43:00",
+      "file": "songs/twisterium-summer-trip-656453.wav",
+      "repeat": true,
+      "art": "art/test2.pxa"
     }
   ]
 }
