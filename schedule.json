@@ -27,7 +27,7 @@
     {
       "time": "2026-12-28 20:59:30",
       "file": "songs/pianoman.wav",
-      "repeat": true,
+      "repeat": false,
       "art": "art/piano.pxa"
     }
   ]
