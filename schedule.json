@@ -23,6 +23,12 @@
       "file": "songs/twisterium-summer-trip-656453.wav",
       "repeat": true,
       "art": "art/test2.pxa"
+    },
+    {
+      "time": "2026-12-28 20:59:30",
+      "file": "songs/pianoman.wav",
+      "repeat": true,
+      "art": "art/piano.pxa"
     }
   ]
 }
